@@ -4,6 +4,7 @@ generator client {
 
 datasource db {
   provider = "sqlite"
+  url      = env("DATABASE_URL")
 }
 
 model MenuItem {
@@ -16,7 +17,7 @@ model MenuItem {
 
 model Order {
   id          Int      @id @default(autoincrement())
-  items       String   // JSON string of ordered items
+  items       String
   totalAmount Float
   createdAt   DateTime @default(now())
 }
