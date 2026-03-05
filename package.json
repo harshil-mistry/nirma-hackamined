@@ -1,0 +1,34 @@
+{
+  "name": "nirma-hackedmind",
+  "version": "1.0.0",
+  "description": "Hackathon MVP - AI Voice Ordering System",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@deepgram/sdk": "^3.9.0",
+    "@prisma/client": "^7.4.2",
+    "dotenv": "^16.5.0",
+    "groq-sdk": "latest",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1",
+    "tailwindcss": "^4.0.14",
+    "@tailwindcss/postcss": "^4.0.14",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3"
+  },
+  "devDependencies": {
+    "prisma": "^7.4.2"
+  }
+}
